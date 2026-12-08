@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LUExmas 개인정보 처리방침</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", system-ui, sans-serif;
+      line-height: 1.7;
+      color: #22201e;
+      background: #faf8f5;
+      font-synthesis: none;
+    }
+
+    body { margin: 0; }
+
+    main {
+      box-sizing: border-box;
+      max-width: 47rem;
+      margin-inline: auto;
+      padding: clamp(2.5rem, 9vw, 5rem) clamp(1.25rem, 5vw, 2.5rem);
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+
+    header { margin-block-end: 2.5rem; }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.9rem, 5.5vw, 2.75rem);
+      line-height: 1.25;
+      letter-spacing: -0.035em;
+    }
+
+    h2 {
+      margin: 0 0 0.65rem;
+      font-size: 1.28rem;
+      line-height: 1.4;
+      color: #833323;
+    }
+
+    p, dl { margin: 0; }
+    p + p { margin-block-start: 0.75rem; }
+    dt { margin-block-start: 0.85rem; font-weight: 700; }
+    dd { margin: 0.2rem 0 0; }
+    a { color: #833323; text-underline-offset: 0.15em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+
+    section {
+      border-block-start: 1px solid #ddd4cb;
+      padding-block: 1.45rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>LUExmas 개인정보 처리방침</h1>
+    </header>
+
+    <section aria-labelledby="photo-access">
+      <h2 id="photo-access">카메라·마이크·사진 권한</h2>
+      <dl>
+        <dt>사진 촬영</dt>
+        <dd>촬영 화면에서 카메라 사용 권한을 요청합니다. 허용하면 카메라를 실시간 미리보기와 사진 촬영에 사용합니다.</dd>
+
+        <dt>동영상 촬영</dt>
+        <dd>사용자가 동영상 촬영을 시작할 때 카메라와 마이크 권한을 요청합니다. 영상과 소리는 iPhone에서 기록하며 외부 서버로 전송하지 않습니다. 사진 촬영에는 마이크를 사용하지 않습니다.</dd>
+
+        <dt>사진 가져오기</dt>
+        <dd>iOS의 사진 선택 화면을 사용하며, 사용자가 선택한 사진만 앱으로 가져옵니다.</dd>
+
+        <dt>사진 앱에 저장</dt>
+        <dd>편집 사진이나 원본 동영상을 저장할 때 사진 앱에 결과를 추가하는 권한을 요청합니다. 카메라, 마이크와 사진 추가 권한은 iPhone 설정에서 변경할 수 있습니다.</dd>
+      </dl>
+    </section>
+
+    <section aria-labelledby="photo-editing">
+      <h2 id="photo-editing">사진과 얼굴 정보 처리</h2>
+      <p>사진의 필터와 보정은 Apple Core Image를 사용해 iPhone에서 처리합니다. 자동 보정은 iPhone에서 사진의 밝기와 색 분포를 분석합니다. 자동 보정이나 인물 보정을 사용할 때는 Apple Vision으로 사진 속 얼굴의 위치와 눈·입·턱 주변의 특징점을 찾습니다. 이 정보는 해당 사진을 편집하는 동안 기기 메모리에서 사용하며 별도 파일로 저장하지 않습니다.</p>
+      <p>촬영 중 <strong>조명 추천</strong>을 누르면 카메라 미리보기 한 장의 밝기와 색을 기기 메모리에서 분석합니다. 이 프레임은 필터를 추천하는 데 사용됩니다.</p>
+      <p>크리스마스 스튜디오는 사용자가 선택한 사진, 편지에 입력한 문구와 장식 설정을 기기의 메모리에 보관해 단일 사진, 네컷 또는 사진 편지를 합성합니다. 선택 사진과 입력 내용은 앱 종료 시 사라지며, 원본 사진은 변경하지 않습니다. 저장 또는 공유를 사용자가 선택하면 완성 사진이 사진 앱이나 사용자가 선택한 공유 대상으로 전달됩니다.</p>
+      <p>편집 중 <strong>필터 추천</strong>을 누르면 현재 구도 안의 사진으로 필터를 추천합니다. 추천 분석과 필터 카드 미리보기 생성은 기기에서 처리하며, 미리보기는 편집 중에만 메모리에 보관합니다.</p>
+    </section>
+
+    <section aria-labelledby="local-storage">
+      <h2 id="local-storage">보관과 삭제</h2>
+      <dl>
+        <dt>편집 임시 저장</dt>
+        <dd>사용자가 <strong>임시 저장</strong>을 선택하면 원본 사진과 편집 설정 한 건을 기기의 앱 저장 공간에 보관합니다. 이 파일에는 iOS 파일 보호를 적용하고 기기 백업에서 제외합니다. 다른 편집을 임시 저장해 교체하거나 촬영 화면의 임시 저장 옵션에서 <strong>임시 저장 삭제</strong>를 선택할 수 있습니다.</dd>
+
+        <dt>동영상 임시 보관</dt>
+        <dd>녹화한 영상은 미리보기와 저장을 위해 앱의 임시 폴더에 보관합니다. 닫기 또는 다시 촬영 시 임시본을 정리하며, 비정상 종료 시 남은 임시 파일은 시스템에서 제거할 수 있습니다.</dd>
+
+        <dt>앱 설정과 내 필터</dt>
+        <dd>촬영 비율, 전면 카메라 설정, 편집 및 안내 화면의 표시 모드(밝게·어둡게), 사용자가 저장한 필터 이름과 색상 설정을 기기의 앱 저장 공간에 보관합니다. 저장한 필터는 <strong>내 필터</strong>에서 개별 삭제할 수 있습니다. 앱을 삭제하면 기기에 보관된 앱 설정, 내 필터, 임시 저장이 삭제됩니다.</dd>
+
+        <dt>사진 앱에 저장한 사진과 동영상</dt>
+        <dd>저장한 사진과 동영상은 iPhone의 사진 앱에서 보관하거나 삭제할 수 있습니다. iCloud 사진 동기화는 사용자의 iCloud 설정을 따릅니다.</dd>
+      </dl>
+    </section>
+
+    <section aria-labelledby="third-parties">
+      <h2 id="third-parties">수집, 전송 및 추적</h2>
+      <p>LUExmas 개발자는 사진, 동영상, 음성, 얼굴 특징점, 편집 설정을 수집하지 않습니다. LUExmas는 이 정보를 외부 서비스로 전송하지 않으며 광고, 이용 분석, 사용자 추적 기능을 사용하지 않습니다.</p>
+    </section>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">문의</h2>
+      <p>운영자 Seungho Kim · <a href="mailto:xkdi12121@naver.com">xkdi12121@naver.com</a></p>
+      <p>개인정보 열람·삭제 및 처리에 관한 문의는 위 이메일로 보내 주세요. 앱 이용 방법은 <a href="LUE-Support.html">LUExmas 앱 지원</a>에서 확인할 수 있습니다.</p>
+    </section>
+  </main>
+</body>
+</html>
